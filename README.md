@@ -190,7 +190,8 @@ Atualmente aprofundando conhecimentos em Arquitetura de Software, Microsserviço
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=leeoze&theme=tokyonight&hide_border=true&locale=pt_BR)
+[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=leeoze&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+
 
 </div>
 
@@ -202,3 +203,5 @@ Construir soluções escaláveis utilizando Python, FastAPI, Docker e tecnologia
 
 ---
 ⭐ Sempre buscando evolução contínua através de estudos, projetos práticos e contribuição para a comunidade de tecnologia.
+
+
